@@ -1,0 +1,501 @@
+activity_id,molecule_chembl_id,decision
+32260,CHEMBL68920,Included
+32263,CHEMBL68920,Failed: Binding assays only
+32265,CHEMBL68920,Failed: Binding assays only
+32267,CHEMBL69960,Included
+32270,CHEMBL69960,Failed: Binding assays only
+32272,CHEMBL69960,Failed: Binding assays only
+32680,CHEMBL137635,Included
+32770,CHEMBL306988,Failed: No validity comment
+32772,CHEMBL66879,Failed: No validity comment
+32780,CHEMBL77085,Included
+33406,CHEMBL443268,Included
+34039,CHEMBL76979,Failed: No validity comment
+34041,CHEMBL76589,Included
+34045,CHEMBL77724,"Failed: Exact, positive finite values"
+34047,CHEMBL420385,"Failed: Exact, positive finite values"
+34049,CHEMBL76904,Included
+34051,CHEMBL1009,Failed: No validity comment
+34669,CHEMBL304271,Included
+35294,CHEMBL296407,Included
+35296,CHEMBL309625,Included
+35297,CHEMBL77825,Failed: No validity comment
+35301,CHEMBL421877,Failed: No validity comment
+36518,CHEMBL310798,Included
+37510,CHEMBL135592,Included
+40025,CHEMBL309866,Failed: No validity comment
+40026,CHEMBL77381,Failed: No validity comment
+41220,CHEMBL76602,Failed: No validity comment
+41222,CHEMBL77737,Failed: No validity comment
+41224,CHEMBL76983,"Failed: Exact, positive finite values"
+41226,CHEMBL308134,Failed: No validity comment
+42300,CHEMBL136491,Included
+42432,CHEMBL77280,"Failed: Exact, positive finite values"
+42433,CHEMBL42423,"Failed: Exact, positive finite values"
+43662,CHEMBL76557,Failed: No validity comment
+44685,CHEMBL336113,Included
+44690,CHEMBL133024,Included
+44695,CHEMBL344652,Included
+44885,CHEMBL77814,Failed: No validity comment
+44886,CHEMBL47986,Included
+44964,CHEMBL441343,"Failed: Exact, positive finite values"
+45867,CHEMBL138125,Included
+45872,CHEMBL137364,Included
+45958,CHEMBL308339,Failed: No validity comment
+45961,CHEMBL78174,Failed: No validity comment
+46694,CHEMBL302552,Included
+47278,CHEMBL309598,Included
+47286,CHEMBL78302,"Failed: Exact, positive finite values"
+47933,CHEMBL67057,Included
+47936,CHEMBL67057,Failed: Binding assays only
+47938,CHEMBL67057,Failed: Binding assays only
+48459,CHEMBL332096,Included
+48552,CHEMBL77387,Failed: No validity comment
+49320,CHEMBL432903,Included
+49323,CHEMBL69964,Included
+49326,CHEMBL65848,Included
+49329,CHEMBL65848,Failed: Binding assays only
+49331,CHEMBL65848,Failed: Binding assays only
+49415,CHEMBL69129,"Failed: Exact, positive finite values"
+49986,CHEMBL78184,Failed: No validity comment
+49988,CHEMBL76985,Included
+49992,CHEMBL145,Failed: No validity comment
+50668,CHEMBL69629,Included
+50671,CHEMBL69629,Failed: Binding assays only
+50673,CHEMBL69629,Failed: Binding assays only
+51141,CHEMBL136492,Included
+51244,CHEMBL77197,Failed: No validity comment
+51249,CHEMBL305695,Failed: No validity comment
+51818,CHEMBL68258,"Failed: Exact, positive finite values"
+52474,CHEMBL76587,Failed: No validity comment
+52480,CHEMBL77456,"Failed: Exact, positive finite values"
+53212,CHEMBL66570,Included
+53215,CHEMBL66570,Failed: Binding assays only
+53217,CHEMBL66570,Failed: Binding assays only
+53758,CHEMBL308048,Failed: No validity comment
+53761,CHEMBL311119,Included
+53763,CHEMBL76905,Included
+53765,CHEMBL77524,Failed: No validity comment
+54402,CHEMBL305194,Included
+54405,CHEMBL305194,Failed: Binding assays only
+54407,CHEMBL305194,Failed: Binding assays only
+54979,CHEMBL307250,Failed: No validity comment
+54990,CHEMBL80155,Included
+56107,CHEMBL343352,Included
+57335,CHEMBL52765,Included
+57442,CHEMBL77436,"Failed: Exact, positive finite values"
+57444,CHEMBL311564,Failed: No validity comment
+57445,CHEMBL76642,Included
+58119,CHEMBL308645,Included
+58122,CHEMBL67003,Included
+58125,CHEMBL67003,Failed: Binding assays only
+58127,CHEMBL67003,Failed: Binding assays only
+58604,CHEMBL307248,Failed: No validity comment
+60010,CHEMBL310958,Failed: No validity comment
+60019,CHEMBL78005,Failed: No validity comment
+61241,CHEMBL134312,Included
+61373,CHEMBL77243,Included
+61374,CHEMBL80745,Included
+61378,CHEMBL77778,Failed: No validity comment
+62047,CHEMBL305246,Included
+62050,CHEMBL305246,Failed: Binding assays only
+62052,CHEMBL305246,Failed: Binding assays only
+62054,CHEMBL69966,Included
+62057,CHEMBL69966,Failed: Binding assays only
+62059,CHEMBL69966,Failed: Binding assays only
+62149,CHEMBL47940,Included
+62715,CHEMBL57712,Failed: No validity comment
+62720,CHEMBL77869,Failed: No validity comment
+63367,CHEMBL69358,Included
+63370,CHEMBL69358,Failed: Binding assays only
+63372,CHEMBL69358,Failed: Binding assays only
+63847,CHEMBL137189,Included
+63852,CHEMBL137617,Included
+63857,CHEMBL137027,Included
+64040,CHEMBL78257,Included
+64049,CHEMBL76082,Failed: No validity comment
+64050,CHEMBL77595,Failed: No validity comment
+65265,CHEMBL309334,Included
+65267,CHEMBL310514,Failed: No validity comment
+66030,CHEMBL304971,Included
+66033,CHEMBL69071,Included
+66037,CHEMBL69071,Failed: Binding assays only
+66490,CHEMBL137534,Included
+66495,CHEMBL137788,Included
+67211,CHEMBL69709,"Failed: Exact, positive finite values"
+67606,CHEMBL424093,Included
+67808,CHEMBL77030,Included
+67822,CHEMBL78150,Failed: No validity comment
+68467,CHEMBL69106,"Failed: Exact, positive finite values"
+68470,CHEMBL264382,Included
+68473,CHEMBL264382,Failed: Binding assays only
+68475,CHEMBL264382,Failed: Binding assays only
+69112,CHEMBL308133,Failed: No validity comment
+69116,CHEMBL307179,Failed: No validity comment
+69854,CHEMBL305782,Included
+69857,CHEMBL308672,Included
+69860,CHEMBL308672,Failed: Binding assays only
+69862,CHEMBL308672,Failed: Binding assays only
+70342,CHEMBL133023,Included
+70559,CHEMBL310400,Failed: No validity comment
+71575,CHEMBL136674,Included
+71725,CHEMBL73820,Included
+71727,CHEMBL79064,Failed: No validity comment
+71728,CHEMBL77803,Included
+71729,CHEMBL75718,Failed: No validity comment
+71733,CHEMBL77298,Failed: No validity comment
+78012,CHEMBL432941,Included
+79181,CHEMBL420609,"Failed: Exact, positive finite values"
+80323,CHEMBL419682,"Failed: Exact, positive finite values"
+81208,CHEMBL322395,Included
+83552,CHEMBL88462,"Failed: Exact, positive finite values"
+84549,CHEMBL431996,Included
+85635,CHEMBL91250,"Failed: Exact, positive finite values"
+85644,CHEMBL88771,"Failed: Exact, positive finite values"
+87623,CHEMBL91815,"Failed: Exact, positive finite values"
+88634,CHEMBL328029,"Failed: Exact, positive finite values"
+88643,CHEMBL314995,"Failed: Exact, positive finite values"
+91573,CHEMBL88483,"Failed: Exact, positive finite values"
+91582,CHEMBL313746,"Failed: Exact, positive finite values"
+91591,CHEMBL89363,"Failed: Exact, positive finite values"
+92603,CHEMBL276711,"Failed: Exact, positive finite values"
+96622,CHEMBL313500,"Failed: Exact, positive finite values"
+98658,CHEMBL89010,"Failed: Exact, positive finite values"
+98667,CHEMBL86531,Included
+99530,CHEMBL315753,"Failed: Exact, positive finite values"
+104507,CHEMBL88606,"Failed: Exact, positive finite values"
+104516,CHEMBL313821,"Failed: Exact, positive finite values"
+105574,CHEMBL266969,"Failed: Exact, positive finite values"
+105738,CHEMBL138691,Included
+105739,CHEMBL138691,Included
+106110,CHEMBL51283,"Failed: Exact, positive finite values"
+106119,CHEMBL52829,Failed: Binding assays only
+106120,CHEMBL52823,Failed: Binding assays only
+106688,CHEMBL8000,"Failed: Exact, positive finite values"
+106691,CHEMBL8000,Failed: Binding assays only
+106877,CHEMBL139307,Included
+106878,CHEMBL139307,Included
+107294,CHEMBL111913,"Failed: Exact, positive finite values"
+107298,CHEMBL322298,Included
+107302,CHEMBL111434,Included
+107306,CHEMBL111197,Included
+107803,CHEMBL291667,"Failed: Exact, positive finite values"
+107904,CHEMBL8091,"Failed: Exact, positive finite values"
+107990,CHEMBL136058,Included
+107991,CHEMBL136058,Included
+107993,CHEMBL136058,Included
+108287,CHEMBL113128,"Failed: Exact, positive finite values"
+108291,CHEMBL109547,"Failed: Exact, positive finite values"
+108323,CHEMBL51854,Failed: Binding assays only
+108863,CHEMBL939,Included
+108868,CHEMBL95320,Included
+109085,CHEMBL8271,"Failed: Exact, positive finite values"
+109639,CHEMBL323775,"Failed: Exact, positive finite values"
+109692,CHEMBL298931,Failed: Binding assays only
+110218,CHEMBL292323,Included
+110240,CHEMBL334334,Failed: Binding assays only
+110242,CHEMBL316764,Failed: Binding assays only
+110479,CHEMBL545315,Included
+110480,CHEMBL545315,Included
+110482,CHEMBL545315,Included
+111014,CHEMBL111365,Included
+111018,CHEMBL113521,"Failed: Exact, positive finite values"
+111131,CHEMBL52591,Failed: Binding assays only
+111701,CHEMBL64459,"Failed: Exact, positive finite values"
+111719,CHEMBL129989,Failed: Binding assays only
+111721,CHEMBL132907,Failed: Binding assays only
+111730,CHEMBL268368,"Failed: Exact, positive finite values"
+111935,CHEMBL422292,Included
+111936,CHEMBL422292,Included
+112444,CHEMBL51573,"Failed: Exact, positive finite values"
+112448,CHEMBL110034,"Failed: Exact, positive finite values"
+112452,CHEMBL113023,Included
+112518,CHEMBL417420,Failed: Binding assays only
+113112,CHEMBL304414,Included
+113789,CHEMBL106232,Included
+113793,CHEMBL327127,Included
+113901,CHEMBL294475,Failed: Binding assays only
+113902,CHEMBL294475,Failed: Binding assays only
+114492,CHEMBL266487,"Failed: Exact, positive finite values"
+114538,CHEMBL293261,Included
+115001,CHEMBL323405,"Failed: Exact, positive finite values"
+115005,CHEMBL331366,"Failed: Exact, positive finite values"
+115064,CHEMBL53310,Failed: Binding assays only
+115581,CHEMBL267019,Included
+115911,CHEMBL285063,Failed: No potential duplicate flag
+115912,CHEMBL285063,Failed: No potential duplicate flag
+115914,CHEMBL136404,Included
+115915,CHEMBL136404,Included
+116316,CHEMBL113356,"Failed: Exact, positive finite values"
+116920,CHEMBL291979,Included
+116922,CHEMBL62843,Included
+116924,CHEMBL63009,"Failed: Exact, positive finite values"
+117058,CHEMBL267941,"Failed: Exact, positive finite values"
+117213,CHEMBL334697,Included
+117214,CHEMBL334697,Failed: Binding assays only
+117228,CHEMBL434827,Included
+117229,CHEMBL434827,Included
+117231,CHEMBL434827,Included
+118165,CHEMBL292287,"Failed: Exact, positive finite values"
+118168,CHEMBL64430,Included
+118170,CHEMBL64068,"Failed: Exact, positive finite values"
+118172,CHEMBL62067,"Failed: Exact, positive finite values"
+118174,CHEMBL64814,"Failed: Exact, positive finite values"
+118461,CHEMBL137082,Included
+118462,CHEMBL137082,Included
+118831,CHEMBL299347,"Failed: Exact, positive finite values"
+118835,CHEMBL324926,Included
+118874,CHEMBL53311,Failed: Binding assays only
+119381,CHEMBL62176,Included
+119394,CHEMBL130694,Failed: Binding assays only
+119396,CHEMBL423159,Failed: Binding assays only
+119922,CHEMBL109759,"Failed: Exact, positive finite values"
+119990,CHEMBL299622,Failed: Binding assays only
+119991,CHEMBL299622,Failed: Binding assays only
+120871,CHEMBL138363,Included
+120872,CHEMBL138363,Included
+120874,CHEMBL93464,Included
+120875,CHEMBL93464,Included
+121283,CHEMBL112080,"Failed: Exact, positive finite values"
+121309,CHEMBL53831,Failed: Binding assays only
+121310,CHEMBL299881,Failed: Binding assays only
+121311,CHEMBL50027,Failed: Binding assays only
+121735,CHEMBL31965,Included
+122056,CHEMBL344486,Included
+122057,CHEMBL344486,Included
+122059,CHEMBL138940,Included
+122060,CHEMBL138940,Included
+122062,CHEMBL138940,Included
+122505,CHEMBL112706,"Failed: Exact, positive finite values"
+122509,CHEMBL321193,Included
+122513,CHEMBL419022,Included
+122535,CHEMBL53426,Failed: Binding assays only
+122536,CHEMBL53426,Failed: Binding assays only
+122537,CHEMBL53711,Failed: Binding assays only
+122538,CHEMBL53711,Failed: Binding assays only
+123349,CHEMBL344177,Included
+123350,CHEMBL344177,Included
+123352,CHEMBL136178,Included
+123353,CHEMBL136178,Included
+123355,CHEMBL136511,Included
+123356,CHEMBL136511,Included
+123751,CHEMBL320339,"Failed: Exact, positive finite values"
+123785,CHEMBL416307,Failed: Binding assays only
+124275,CHEMBL64165,"Failed: Exact, positive finite values"
+124308,CHEMBL130116,Failed: Binding assays only
+124325,CHEMBL44,Included
+124595,CHEMBL136102,Included
+124596,CHEMBL136102,Included
+124598,CHEMBL336264,Included
+124599,CHEMBL336264,"Failed: Exact, positive finite values"
+125063,CHEMBL104153,Included
+125108,CHEMBL53156,Failed: Binding assays only
+125109,CHEMBL53156,Failed: Binding assays only
+125565,CHEMBL95774,Included
+125659,CHEMBL130893,Failed: Binding assays only
+125663,CHEMBL129907,Failed: Binding assays only
+125665,CHEMBL131653,Failed: Binding assays only
+125676,CHEMBL268868,Included
+125682,CHEMBL268868,Failed: Binding assays only
+125685,CHEMBL7352,"Failed: Exact, positive finite values"
+125689,CHEMBL7352,Failed: Binding assays only
+125800,CHEMBL7775,Included
+125805,CHEMBL7775,Failed: Binding assays only
+125815,CHEMBL8222,"Failed: Exact, positive finite values"
+126489,CHEMBL53711,Failed: Binding assays only
+126490,CHEMBL53711,Failed: Binding assays only
+127172,CHEMBL60200,"Failed: Exact, positive finite values"
+127175,CHEMBL61119,Included
+127318,CHEMBL64231,"Failed: Exact, positive finite values"
+127421,CHEMBL335440,Included
+127736,CHEMBL50647,Included
+127740,CHEMBL320705,Included
+127787,CHEMBL51228,Failed: Binding assays only
+128253,CHEMBL130117,Failed: Binding assays only
+128255,CHEMBL129930,Failed: Binding assays only
+128843,CHEMBL48172,"Failed: Exact, positive finite values"
+128847,CHEMBL113863,Included
+129395,CHEMBL553,Included
+129504,CHEMBL62699,"Failed: Exact, positive finite values"
+129764,CHEMBL92086,Included
+129765,CHEMBL92086,Included
+130156,CHEMBL109631,Included
+130236,CHEMBL52015,Failed: Binding assays only
+130237,CHEMBL53796,Failed: Binding assays only
+130238,CHEMBL53796,Failed: Binding assays only
+130239,CHEMBL51853,Failed: Binding assays only
+130240,CHEMBL51853,Failed: Binding assays only
+130896,CHEMBL294205,"Failed: Exact, positive finite values"
+130899,CHEMBL293913,Included
+130926,CHEMBL133283,Failed: Binding assays only
+130930,CHEMBL7914,Included
+130935,CHEMBL7914,Failed: Binding assays only
+130938,CHEMBL7929,"Failed: Exact, positive finite values"
+130941,CHEMBL7929,Failed: Binding assays only
+131068,CHEMBL334801,Included
+131069,CHEMBL334801,Included
+131071,CHEMBL334801,Included
+131441,CHEMBL111618,"Failed: Exact, positive finite values"
+131445,CHEMBL325589,Included
+132037,CHEMBL99024,Included
+132094,CHEMBL59812,Included
+132136,CHEMBL130337,Failed: Binding assays only
+132358,CHEMBL434828,Included
+132359,CHEMBL434828,Included
+132779,CHEMBL49596,Failed: No potential duplicate flag
+132844,CHEMBL50519,Failed: Binding assays only
+133312,CHEMBL63455,"Failed: Exact, positive finite values"
+133314,CHEMBL293250,Included
+133316,CHEMBL62701,Included
+133541,CHEMBL51659,Failed: No potential duplicate flag
+133542,CHEMBL51659,Failed: No potential duplicate flag
+133544,CHEMBL135142,Included
+133545,CHEMBL135142,Included
+133547,CHEMBL343722,Included
+133548,CHEMBL343722,Included
+133984,CHEMBL448154,Included
+134564,CHEMBL303127,"Failed: Exact, positive finite values"
+135131,CHEMBL50470,Failed: No potential duplicate flag
+135135,CHEMBL104244,Included
+135211,CHEMBL53777,Failed: Binding assays only
+135212,CHEMBL53777,Failed: Binding assays only
+135765,CHEMBL293889,Included
+135767,CHEMBL61278,"Failed: Exact, positive finite values"
+135801,CHEMBL267869,"Failed: Exact, positive finite values"
+136079,CHEMBL140561,Included
+136080,CHEMBL140561,Included
+136082,CHEMBL140561,Included
+136084,CHEMBL345077,Included
+136085,CHEMBL345077,Included
+136425,CHEMBL107472,Included
+136429,CHEMBL326041,"Failed: Exact, positive finite values"
+136433,CHEMBL111247,"Failed: Exact, positive finite values"
+137102,CHEMBL139044,Included
+137103,CHEMBL139044,Included
+137105,CHEMBL139095,Included
+137106,CHEMBL139095,Included
+137440,CHEMBL324543,"Failed: Exact, positive finite values"
+137444,CHEMBL113070,Included
+137448,CHEMBL109725,"Failed: Exact, positive finite values"
+137455,CHEMBL104779,Included
+138225,CHEMBL64781,"Failed: Exact, positive finite values"
+138233,CHEMBL319620,Failed: Binding assays only
+138375,CHEMBL266255,"Failed: Exact, positive finite values"
+138492,CHEMBL134371,Included
+138493,CHEMBL134371,"Failed: Exact, positive finite values"
+138953,CHEMBL301612,Included
+139013,CHEMBL52765,Failed: Binding assays only
+139014,CHEMBL50344,Failed: Binding assays only
+139390,CHEMBL293251,Included
+139392,CHEMBL294341,"Failed: Exact, positive finite values"
+139395,CHEMBL60472,Included
+139439,CHEMBL131407,Failed: Binding assays only
+139593,CHEMBL342828,Included
+139594,CHEMBL342828,Included
+139596,CHEMBL342828,Included
+139961,CHEMBL299194,Failed: No potential duplicate flag
+139965,CHEMBL323699,"Failed: Exact, positive finite values"
+140014,CHEMBL54067,Failed: Binding assays only
+140478,CHEMBL291359,Included
+140517,CHEMBL335074,Failed: Binding assays only
+141071,CHEMBL109296,Included
+141079,CHEMBL111339,Included
+141112,CHEMBL52197,Failed: Binding assays only
+142383,CHEMBL109525,"Failed: Exact, positive finite values"
+142994,CHEMBL7939,Included
+142999,CHEMBL7939,Failed: Binding assays only
+143002,CHEMBL8163,"Failed: Exact, positive finite values"
+143005,CHEMBL8095,Included
+143010,CHEMBL8095,Failed: Binding assays only
+143066,CHEMBL268441,"Failed: Exact, positive finite values"
+143069,CHEMBL268441,Failed: Binding assays only
+143211,CHEMBL345109,Included
+143212,CHEMBL345109,Included
+143214,CHEMBL345109,Included
+143687,CHEMBL110905,"Failed: Exact, positive finite values"
+144108,CHEMBL607707,Included
+144215,CHEMBL293986,Included
+144234,CHEMBL8223,Included
+144239,CHEMBL8036,"Failed: Exact, positive finite values"
+144242,CHEMBL8036,Failed: Binding assays only
+144667,CHEMBL332269,Included
+144687,CHEMBL300217,Failed: Binding assays only
+144688,CHEMBL300217,Failed: Binding assays only
+144689,CHEMBL53753,Failed: Binding assays only
+144690,CHEMBL53753,Failed: Binding assays only
+161214,CHEMBL300936,"Failed: Exact, positive finite values"
+182065,CHEMBL428690,Included
+183887,CHEMBL14932,Included
+184317,CHEMBL48085,Failed: Binding assays only
+185100,CHEMBL38199,Included
+185101,CHEMBL38199,Included
+186628,CHEMBL553,Failed: No potential duplicate flag
+186630,CHEMBL939,Included
+187807,CHEMBL29197,Failed: No potential duplicate flag
+189000,CHEMBL287007,Included
+189001,CHEMBL287007,Included
+189002,CHEMBL37346,Failed: No potential duplicate flag
+189003,CHEMBL39563,"Failed: Exact, positive finite values"
+189082,CHEMBL15346,Included
+189084,CHEMBL15202,Included
+190221,CHEMBL554,Included
+191433,CHEMBL36819,Included
+191434,CHEMBL36819,Included
+191435,CHEMBL40130,Included
+191436,CHEMBL40130,Included
+191437,CHEMBL35820,Failed: No potential duplicate flag
+191495,CHEMBL14627,Included
+192570,CHEMBL290096,Failed: No potential duplicate flag
+192571,CHEMBL289787,"Failed: Exact, positive finite values"
+193127,CHEMBL45564,Failed: Binding assays only
+196098,CHEMBL37099,"Failed: Exact, positive finite values"
+198300,CHEMBL460731,Included
+198302,CHEMBL460731,Failed: Binding assays only
+198799,CHEMBL50,Failed: Binding assays only
+199602,CHEMBL37543,Included
+199603,CHEMBL37543,Included
+199604,CHEMBL287289,Included
+199605,CHEMBL287289,Included
+199646,CHEMBL514436,Included
+200768,CHEMBL39320,Included
+200769,CHEMBL39320,Included
+200770,CHEMBL289162,Included
+200771,CHEMBL289162,Included
+200875,CHEMBL14952,Included
+202120,CHEMBL37373,Included
+202121,CHEMBL37373,Included
+202122,CHEMBL39715,Included
+202123,CHEMBL39715,Included
+202124,CHEMBL289213,Included
+202125,CHEMBL289213,Included
+203323,CHEMBL273789,Included
+203325,CHEMBL517907,Included
+203327,CHEMBL517907,Failed: Binding assays only
+203329,CHEMBL460732,Included
+204578,CHEMBL540701,Included
+205655,CHEMBL287832,Included
+205656,CHEMBL287832,Included
+208007,CHEMBL39337,Failed: No potential duplicate flag
+208008,CHEMBL39337,Included
+208009,CHEMBL39337,Failed: No potential duplicate flag
+208010,CHEMBL40734,Failed: No potential duplicate flag
+208011,CHEMBL40734,Included
+208012,CHEMBL40734,Failed: No potential duplicate flag
+209193,CHEMBL39811,Included
+209194,CHEMBL39811,Included
+210398,CHEMBL36727,Included
+210399,CHEMBL36727,Included
+210400,CHEMBL39355,Included
+210401,CHEMBL39355,Included
+210448,CHEMBL493428,Included
+210450,CHEMBL493428,Failed: Binding assays only
+213204,CHEMBL44227,Failed: Binding assays only
+214991,CHEMBL289959,Failed: No potential duplicate flag
+215556,CHEMBL47966,Failed: Binding assays only
+216291,CHEMBL14874,Included
+218693,CHEMBL416611,Included
+218694,CHEMBL416611,Included
+219940,CHEMBL36967,Included
+219941,CHEMBL36967,Included
+220991,CHEMBL36164,Included
+220992,CHEMBL36164,Included

@@ -1,0 +1,9 @@
+stage,remaining
+All records,500
+"Human EGFR, IC50 in nM",500
+Binding assays only,396
+"Exact, positive finite values",303
+No potential duplicate flag,286
+No validity comment,245
+Parent ID present,245
+Distinct structures after aggregation,190

@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EGFR • Prediction explorer</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f5;color:#173340;font:16px/1.5 system-ui;margin:0}main{max-width:1060px;margin:auto;padding:4%}
+header,.controls,.stats{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{font-size:13px;letter-spacing:.08em;border-bottom:1px solid #b5c9cb;padding-bottom:14px}
+h1{font-size:clamp(28px,4.5vw,48px);letter-spacing:-.04em;line-height:1.1;margin:28px 0 12px}
+h2{font-size:19px;margin:0 0 8px}p{margin:8px 0 20px}a,b{color:#006d65}
+select,input,button{font:inherit;color:inherit;background:white;border:1px solid #adc2c6;border-radius:7px;padding:7px}
+button{background:#006d65;color:white;cursor:pointer}section,.stats div{background:white;border:1px solid #dee8e7;border-radius:12px;padding:18px}
+.stats{margin:18px 0}.stats div{flex:1;min-width:115px}strong{display:block;font-size:26px}
+.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:15px}small,footer{color:#496371}footer{margin-top:24px;font-size:14px}
+table{width:100%;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px 4px;border-bottom:1px solid #dae6e7}th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;background:white}svg{width:100%;display:block}circle:hover{fill:#b34715;opacity:1}
+@media(max-width:780px){.cols{display:block}section{margin-bottom:12px}.stats div{min-width:41%}main{padding:14px}section{padding:11px}}
+</style>
+<main>
+<header><b>EGFR &nbsp; / &nbsp; MODEL EVALUATION</b><span>JAINUL SHAIKH · UNIVERSITY AT BUFFALO</span></header>
+<h1>How well do predictions transfer?</h1>
+<p>Each compound was scored by a model trained without its scaffold group. Compare three models across five held-out groups.</p>
+<div class="controls"><label>Model &nbsp;<select id="model"><option value="Forest">Random forest</option><option>Ridge</option><option value="Mean">Training mean</option></select></label>
+<label>Test fold &nbsp;<select id="fold"><option value="0">All folds</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<button id="download">Export selection ↓</button></div>
+<div class="stats" id="stats" aria-live="polite"></div>
+<div class="cols">
+<section><h2>Observed vs. predicted pIC50</h2><small>The dashed line shows perfect agreement.</small>
+<svg id="chart" viewBox="0 0 430 405" role="img" aria-label="Observed and predicted pIC50 scatter plot"></svg>
+<small id="detail">Hover over a point or search the table for its compound ID.</small></section>
+<section><h2>Largest errors first</h2>
+<input id="query" type="search" placeholder="Search ChEMBL ID" aria-label="Search compound table" style="width:100%">
+<div style="max-height:365px;overflow:auto"><table><thead><tr><th>Compound</th><th>Observed</th><th>Pred.</th><th>|Error|</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>Search filters the table only. Metrics and export use the selected fold.</small></section></div>
+<footer><b>Interpretation</b> &nbsp; Lower MAE and RMSE indicate smaller errors. Negative R² means the predictions performed worse than using the observed mean of that evaluation subset. A one-unit pIC50 difference corresponds to a tenfold difference in IC50.
+<p>Exploratory analysis of reported binding measurements. These estimates cannot establish clinical benefit. Data adapted from <a href="https://www.ebi.ac.uk/chembl/">ChEMBL</a> under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p></footer>
+</main>
+<script>
+const data=__ROWS__, el=id=>document.getElementById(id), avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+let selected=[];
+function update(){
+ const key=el('model').value,f=+el('fold').value;
+ selected=data.filter(r=>!f||r.fold===f).map(r=>({...r,y:r[key],err:Math.abs(r[key]-r.pIC50)})).sort((a,b)=>b.err-a.err);
+ const mean=avg(selected.map(r=>r.pIC50)), mse=avg(selected.map(r=>r.err**2)),v=avg(selected.map(r=>(r.pIC50-mean)**2));
+ el('stats').innerHTML=['Compounds','MAE','RMSE','R²'].map((k,i)=>'<div>'+k+'<strong>'+[selected.length,avg(selected.map(r=>r.err)).toFixed(3),Math.sqrt(mse).toFixed(3),(1-mse/v).toFixed(3)][i]+'</strong></div>').join('');
+ const x=n=>52+(n-2)*35,y=n=>350-(n-2)*32;
+ let s='<g fill="#496371" font-size="13" text-anchor="middle"><text x="230" y="400">Observed pIC50</text><text transform="translate(13 190) rotate(-90)">Predicted pIC50</text>';
+ for(let t=2;t<=12;t+=2)s+='<path stroke="#e1eaea" d="M52 '+y(t)+'H402 M'+x(t)+' 30V350"/><text x="'+x(t)+'" y="371">'+t+'</text><text x="34" y="'+(y(t)+5)+'">'+t+'</text>';
+ s+='</g><path stroke="#637987" stroke-dasharray="5 4" d="M52 350L402 30"/>';
+ el('chart').innerHTML=s+selected.map((r,i)=>'<circle data-index="'+i+'" cx="'+x(r.pIC50)+'" cy="'+y(r.y)+'" r="4.3" opacity=".7" fill="#00887e"/>').join('');
+ el('detail').textContent='Hover over a point or search the table for its compound ID.';
+ table();
+}
+function table(){
+ const q=el('query').value.trim().toUpperCase();
+ el('rows').innerHTML=selected.filter(r=>r.compound.includes(q)).map(r=>'<tr><td>'+r.compound+'</td><td>'+r.pIC50.toFixed(2)+'</td><td>'+r.y.toFixed(2)+'</td><td>'+r.err.toFixed(2)+'</td></tr>').join('')||'<tr><td colspan="4">No matching compounds</td></tr>';
+}
+el('chart').onpointerover=e=>{const r=selected[e.target.dataset.index];if(r)el('detail').textContent=r.compound+' · Fold '+r.fold+' · Observed '+r.pIC50.toFixed(2)+' · Predicted '+r.y.toFixed(2)};
+el('download').onclick=()=>{
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([['compound,fold,observed,predicted,absolute_error',...selected.map(r=>[r.compound,r.fold,r.pIC50,r.y,r.err].join(','))].join('\n')],{type:'text/csv'}));
+ a.download='EGFR_'+el('model').value+'_fold_'+el('fold').value+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+el('query').oninput=table;el('model').onchange=el('fold').onchange=update;update();
+</script></html>
